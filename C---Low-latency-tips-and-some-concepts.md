@@ -24,7 +24,6 @@ int main()
 {
     enum class Color {Red, Green, Blue};
     using namespace learn_templates;
-
     bool isRed = Test<Color, Color::Red, Color::Blue, Color::Green>::test(Color::Red);
     bool isYellow = Test<Color, Color::Red, Color::Blue, Color::Green>::test(static_cast<Color>(3));
 
