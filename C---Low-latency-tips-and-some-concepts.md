@@ -83,3 +83,5 @@ int main()
     return 0;
 }
 ```
+
+4. We can also have a provision for layout using CONFIGURE_SLOT
