@@ -3,7 +3,7 @@ Usage : setsockopt(fd, IPPROTO_IP, ...)
 
 2. Recursive template example
 
-`namespace learn_templates
+`namespace learn_templates`
 {
   template<typename E, E... Args> struct Test;
   /*Base case specialization. Return false when no args are provided*/
